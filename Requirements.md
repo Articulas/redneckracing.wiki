@@ -1,1 +1,1 @@
-If you are new to this site you must have pyton 2.7 or better installed, along with an installation of pygmae python libraries. 
+If you are new to this site you must have Python 2.7 or better installed, along with an installation of pygmae python libraries. 
